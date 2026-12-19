@@ -3,7 +3,8 @@
   <h1>Johan Bedoya</h1>
   <p><strong>Catedral Research</strong> · Investigación independiente</p>
   <p>Matemáticas · Física · Sistemas computacionales · Filosofía</p>
-  <p><a href="https://github.com/johanska/SECU_JC_GITHUB_PUBLIC_OUTPUTS_v1">SECU–JC · publicación y resultados seleccionados</a></p>
+  <p><a href="https://github.com/johanska/SECU_JC_GITHUB_PUBLIC_OUTPUTS_v1">SECU–JC · publicación y resultados seleccionados</a> · <a href="https://doi.org/10.5281/zenodo.18141882">DOI (Zenodo)</a></p>
+  <p>Contacto científico: <a href="mailto:secu.quan@gmail.com">secu.quan@gmail.com</a></p>
 </div>
 
 ---
