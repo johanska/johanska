@@ -3,7 +3,7 @@
   <h1>Johan Bedoya</h1>
   <p><strong>Catedral Research</strong> · Investigación independiente</p>
   <p>Matemáticas · Física · Sistemas computacionales · Filosofía</p>
-  <p><a href="https://github.com/johanska/SECU_JC_GITHUB_PUBLIC_OUTPUTS_v1">SECU–JC · publicación y resultados seleccionados</a> · <a href="https://doi.org/10.5281/zenodo.18141882">DOI (Zenodo)</a></p>
+  <p><a href="https://github.com/johanska/SECU_JC_GITHUB_PUBLIC_OUTPUTS_v1">SECU–JC · preprint histórico y rectificación</a> · <a href="https://doi.org/10.5281/zenodo.18141882">DOI (Zenodo)</a></p>
   <p><a href="https://johanska.github.io/">Catedral Research · sitio web oficial</a></p>
   <p><a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bedoya%2C%20Johan%22&amp;l=list&amp;p=1&amp;s=10&amp;sort=bestmatch">Publicaciones en Zenodo · catálogo por autor</a></p>
   <p>Contacto científico: <a href="mailto:secu.quan@gmail.com">secu.quan@gmail.com</a></p>
@@ -15,7 +15,7 @@
 
 Estudio cómo las relaciones, las restricciones y la información determinan las posibilidades de un sistema. Me interesa entender fenómenos complejos a partir de preguntas precisas, casos pequeños y métodos verificables.
 
-Catedral Research reúne mis lecturas, notas de investigación, simulaciones y demostraciones didácticas. Desarrollo el proyecto con el apoyo de herramientas de inteligencia artificial; distingo las ideas exploratorias de los resultados demostrados y de los trabajos revisados externamente.
+Catedral Research reúne mis lecturas, notas de investigación, simulaciones y demostraciones didácticas. Distingo las ideas exploratorias de los resultados demostrados y de los trabajos revisados externamente. Soy responsable de los contenidos y de las afirmaciones que publico. Mi método de revisión y las herramientas que utilizo se describen [aquí](https://johanska.github.io/metodo.html).
 
 ## Líneas seleccionadas
 
@@ -26,13 +26,19 @@ Catedral Research reúne mis lecturas, notas de investigación, simulaciones y d
 | Sistemas computacionales | Coherencia estructural, medición, observabilidad e interfaces responsables. |
 | Filosofía | Electicismo, Axioma 0 y responsabilidad. |
 
+## Investigación destacada
+
+- **[Órdenes sin etiquetas](https://johanska.github.io/ordenes.html)** — inversión de la ley de órbitas bajo intercambiabilidad y su relación con la reconstrucción causal; resultado clásico aplicado a este problema.
+- **[Reconstrucción causal](https://johanska.github.io/causal.html)** — estudio del orden, la escala y las condiciones de identificación geométrica.
+- **[SECU–JC](https://johanska.github.io/secu-jc.html)** — diagnóstico de trayectorias cuánticas simuladas; reanálisis agrupado y controles pendientes.
+
 ## Publicaciones en Zenodo
 
 Reúno aquí una selección de mis publicaciones y preprints. Cada enlace conduce al registro original, con sus condiciones de acceso, versión y licencia. El catálogo completo se actualiza en [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bedoya%2C%20Johan%22&l=list&p=1&s=10&sort=bestmatch).
 
 | Publicación | Enfoque |
 | --- | --- |
-| [SECU–JC](https://doi.org/10.5281/zenodo.18141882) | Filtrado por coherencia estructural y asociación con fidelidad en simulaciones de Jaynes–Cummings. |
+| [SECU–JC](https://doi.org/10.5281/zenodo.18141882) | Preprint histórico; [rectificación del reanálisis agrupado](https://johanska.github.io/secu-jc.html): asociación con una puntuación estructural, no fidelidad de Uhlmann. |
 | [SECU Open Replication Capsule v1](https://zenodo.org/records/20375070) | Cápsula pública de auditoría de trayectorias parciales con datos controlados. |
 | [SECU–AntiLoop](https://zenodo.org/records/19443056) | Estudio de histéresis y memoria direccional a lo largo de ciclos de control. |
 | [Transducción coherente del vacío modulado](https://zenodo.org/records/19689725) | Modelo de un modo bosónico con bombeo paramétrico y pérdida; propuesta de descomposición estructural. |
@@ -67,4 +73,3 @@ Comparto ejemplos autocontenidos con código, pruebas locales, instrucciones y l
 
 La selección de materiales públicos no implica que la arquitectura, los datos o el código de los desarrollos internos sean de acceso abierto. Las propuestas no se presentan como una validación independiente ni una revisión por pares.
 
-> Aprende, no me sigas.
