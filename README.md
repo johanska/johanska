@@ -3,7 +3,6 @@
   <h1>Johan Bedoya</h1>
   <p><strong>Catedral Research</strong> · Investigación independiente</p>
   <p>Matemáticas · Física · Sistemas computacionales · Filosofía</p>
-  <p><a href="https://github.com/johanska/SECU_JC_GITHUB_PUBLIC_OUTPUTS_v1">SECU–JC · preprint histórico y rectificación</a> · <a href="https://doi.org/10.5281/zenodo.18141882">DOI (Zenodo)</a></p>
   <p><a href="https://johanska.github.io/">Catedral Research · sitio web oficial</a></p>
   <p><a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bedoya%2C%20Johan%22&amp;l=list&amp;p=1&amp;s=10&amp;sort=bestmatch">Publicaciones en Zenodo · catálogo por autor</a></p>
   <p>Contacto científico: <a href="mailto:secu.quan@gmail.com">secu.quan@gmail.com</a></p>
@@ -13,18 +12,32 @@
 
 ## Sobre mi trabajo
 
-Estudio cómo las relaciones, las restricciones y la información determinan las posibilidades de un sistema. Me interesa entender fenómenos complejos a partir de preguntas precisas, casos pequeños y métodos verificables.
+Estudio cómo las relaciones, las restricciones y la información determinan las posibilidades de un sistema. Mi trabajo abarca la investigación matemática y física, la modelización computacional y el diseño de sistemas de software. Desarrollo ideas desde su formulación matemática hasta prototipos, simulaciones, casos de prueba y procedimientos de verificación.
 
-Catedral Research reúne mis lecturas, notas de investigación, simulaciones y demostraciones didácticas. Distingo las ideas exploratorias de los resultados demostrados y de los trabajos revisados externamente. Soy responsable de los contenidos y de las afirmaciones que publico. Mi método de revisión y las herramientas que utilizo se describen [aquí](https://johanska.github.io/metodo.html).
+Catedral Research reúne mis investigaciones, desarrollos computacionales, demostraciones, simulaciones y estudios filosóficos. Mi propósito es comprender sistemas complejos y traducir sus principios en modelos y arquitecturas que puedan analizarse, ponerse a prueba y mejorarse. Distingo las ideas exploratorias de los resultados demostrados y de los trabajos revisados externamente. Soy responsable de los contenidos y de las afirmaciones que publico. Mi método de revisión y las herramientas que utilizo se describen [aquí](https://johanska.github.io/metodo.html).
 
 ## Líneas seleccionadas
 
 | Área | Enfoque |
 | --- | --- |
 | Geometría y causalidad | Órdenes, reconstrucción causal y geometría del espacio-tiempo. |
-| Física y matemáticas | Sistemas cuánticos abiertos, geometría diferencial y ejemplos computacionales. |
-| Sistemas computacionales | Coherencia estructural, medición, observabilidad e interfaces responsables. |
+| Física matemática | Sistemas cuánticos abiertos, geometría diferencial, dinámica no lineal y campos. |
+| Matemática computacional | Combinatoria, teoría de grafos, simulación numérica y verificación formal. |
+| Ingeniería de sistemas | Diseño de arquitecturas, invariantes, concurrencia, gestión de estado, observabilidad y límites operativos. |
 | Filosofía | Electicismo, Axioma 0 y responsabilidad. |
+
+## Desarrollo científico e ingeniería
+
+Trabajo también en problemas de arquitectura computacional, coordinación concurrente, preservación de restricciones e invariantes, verificación de estados y trazabilidad de decisiones. Mi metodología combina especificación, implementación, pruebas adversariales y revisión de resultados, con una separación explícita entre prototipos de investigación y sistemas validados para producción.
+
+| Entorno o disciplina | Aplicación |
+| --- | --- |
+| Python y Jupyter | Modelización, simulación numérica, enumeración combinatoria y análisis experimental. |
+| Lean 4 | Formalización de resultados matemáticos concretos y comprobación de sus hipótesis. |
+| macOS, Linux y Windows | Desarrollo y pruebas en distintos entornos locales, incluido Linux virtualizado. |
+| Git y GitHub | Control de versiones, documentación y organización de código reproducible. |
+| Verificación y pruebas | Pruebas unitarias, casos límite, contraejemplos, controles de integridad y reproducción de resultados. |
+| Arquitectura de software | Diseño de modelos de estado, restricciones, coordinación y separación de responsabilidades. |
 
 ## Investigación destacada
 
@@ -54,7 +67,7 @@ La publicación de estas versiones no equivale a revisión por pares ni a confir
 
 ## Código y laboratorios reproducibles
 
-Comparto ejemplos autocontenidos con código, pruebas locales, instrucciones y licencia MIT. Son recortes didácticos que ilustran preguntas de mi investigación, no las implementaciones completas.
+Publico implementaciones autocontenidas y laboratorios reproducibles, con código fuente, instrucciones de ejecución, pruebas y resultados de referencia. Cada repositorio delimita el problema que aborda, los supuestos del modelo y el alcance de sus resultados. Esta selección ofrece acceso a una parte de mi trabajo científico y computacional.
 
 | Repositorio | Ejemplo |
 | --- | --- |
@@ -71,5 +84,5 @@ Comparto ejemplos autocontenidos con código, pruebas locales, instrucciones y l
 - Documentar supuestos, límites y procedimientos de reproducción cuando corresponda.
 - Promover la corrección fundamentada y el aprendizaje abierto.
 
-La selección de materiales públicos no implica que la arquitectura, los datos o el código de los desarrollos internos sean de acceso abierto. Las propuestas no se presentan como una validación independiente ni una revisión por pares.
+Mantengo separados los desarrollos de investigación internos y los materiales que preparo para publicación. Los resultados públicos se identifican según su evidencia, alcance y estado de revisión.
 
